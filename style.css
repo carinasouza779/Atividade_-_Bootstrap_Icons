@@ -1,0 +1,25 @@
+body{
+    display: flex;
+    background-color: rgb(185, 183, 175);
+}
+
+
+.icone{
+    color: rgb(209, 209, 221);
+}
+
+h3{
+    color: black;
+}
+
+.conversa{
+    color: blue;
+}
+
+h5{
+    color: rgb(25, 25, 121);
+}
+
+.compra{
+    color: black;
+}
